@@ -13,6 +13,7 @@ A curated list of geometric algebra resources, inspired by [awesome](https://git
 ### Libraries
 
 - [ganja.js](https://github.com/enkimute/ganja.js) :: a GA generator in javascript 
+- [chasles](https://github.com/FelipeBeltranING/chasles) :: 3D PGA in TypeScript, with GLSL/WGSL shaders and a three.js adapter
 - [clifford](https://github.com/pygae/clifford) :: a numerical GA package in python
 - [Grassmann.jl](https://github.com/chakravala/Grassmann.jl) :: GA in julia
 - [galgebra](https://github.com/pygae/galgebra) :: symbolic GA package for sympy
